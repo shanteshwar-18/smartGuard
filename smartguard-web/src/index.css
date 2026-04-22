@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --bg: #0A0A0A;
+  --surface: #111111;
+  --cardBorder: #1E1E1E;
+  --navBg: #0D0D0D;
+  --navBorder: #1A1A1A;
+  --textPrimary: #FFFFFF;
+  --textSecondary: #888888;
+  --textMuted: #444444;
+  --accent: #00D4FF;
+  --node2Color: #A78BFA;
+  --node3Color: #FBBF24;
+  --success: #4ADE80;
+  --danger: #F87171;
+  --warning: #FBBF24;
+  --btnPrimary: #FFFFFF;
+  --btnPrimaryText: #000000;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Space Grotesk', sans-serif;
+  background-color: var(--bg);
+  color: var(--textPrimary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Mobile-first constraint (Spoofs mobile on desktop) */
+#root {
+  max-width: 480px;
+  margin: 0 auto;
+  min-height: 100vh;
+  position: relative;
+  background-color: var(--bg);
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+  overflow-x: hidden;
+  padding-bottom: 70px; /* Safe area for bottom nav */
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  outline: none;
+}

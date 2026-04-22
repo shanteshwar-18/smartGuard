@@ -1,0 +1,96 @@
+.logs-container {
+  padding: 20px 20px 0 20px;
+  height: calc(100vh - 70px); /* 70px is nav bar height */
+  display: flex;
+  flex-direction: column;
+}
+
+.screen-title {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.filter-chips {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  margin-bottom: 24px;
+  padding-bottom: 8px;
+}
+
+.filter-chips::-webkit-scrollbar {
+  display: none;
+}
+
+.filter-chip {
+  padding: 8px 16px;
+  border-radius: 20px;
+  background: var(--navBg);
+  border: 1px solid var(--cardBorder);
+  color: var(--textSecondary);
+  white-space: nowrap;
+}
+
+.filter-chip.active {
+  background: #FFF;
+  color: #000;
+  border-color: #FFF;
+  font-weight: bold;
+}
+
+.logs-list {
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  flex: 1;
+  padding-bottom: 20px;
+}
+
+/* Hide scrollbar for cleaner look */
+.logs-list::-webkit-scrollbar {
+  display: none;
+}
+
+.log-item {
+  display: flex;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--surface);
+}
+
+.log-icon-box {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 16px;
+}
+
+.log-content {
+  flex: 1;
+}
+
+.log-title {
+  font-weight: bold;
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.log-subtitle {
+  font-size: 12px;
+  color: var(--textSecondary);
+}
+
+.log-time {
+  font-size: 12px;
+  color: var(--textMuted);
+}
+
+.empty-state {
+  text-align: center;
+  color: var(--textSecondary);
+  margin-top: 40px;
+}

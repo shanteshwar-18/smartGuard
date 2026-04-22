@@ -1,0 +1,305 @@
+.dashboard-container {
+  padding: 20px;
+}
+
+.dash-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.logo-box {
+  width: 24px;
+  height: 24px;
+  background: white;
+  color: black;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 12px;
+  margin-right: 8px;
+}
+
+.dash-title {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.status-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.status-dot.green { background-color: var(--success); }
+.status-dot.red { background-color: var(--danger); }
+
+.alert-banner {
+  background-color: var(--dangerTint);
+  border: 1px solid var(--danger);
+  border-radius: 12px;
+  padding: 16px;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  color: var(--danger);
+  margin-bottom: 20px;
+}
+
+.alert-banner strong {
+  display: block;
+}
+
+.alert-banner p {
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+.garage-card {
+  background: var(--surface);
+  border-radius: 16px;
+  border: 1px solid var(--cardBorder);
+  height: 220px;
+  margin-bottom: 12px;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.garage-card.presence-alert {
+  border: 2px solid rgba(248, 113, 113, 0.4);
+}
+
+.garage-visual {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.door-frame {
+  width: 140px;
+  height: 100px;
+  border: 4px solid #444;
+  border-bottom: none;
+  position: relative;
+  overflow: hidden;
+}
+
+.door-panel {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 100%;
+  background: repeating-linear-gradient(
+    to bottom,
+    #888,
+    #888 10px,
+    #666 10px,
+    #666 12px
+  );
+  transition: transform 0.3s ease-out;
+}
+
+.garage-status-pill {
+  text-align: center;
+  padding: 10px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.progress-bar-bg {
+  height: 4px;
+  background: var(--cardBorder);
+  width: 100%;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  background: var(--accent);
+  transition: width 0.3s ease-out;
+}
+
+.controls-row {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 24px;
+  margin-top: 10px;
+}
+
+.control-btn {
+  flex: 1;
+  height: 48px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  opacity: 1;
+  transition: opacity 0.2s;
+}
+
+.control-btn:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.control-btn.open {
+  background: var(--btnPrimary);
+  color: var(--btnPrimaryText);
+}
+
+.control-btn.close {
+  background: var(--surface);
+  border: 1px solid var(--cardBorder);
+  color: #FFF;
+}
+
+.status-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.status-card {
+  background: var(--surface);
+  border-radius: 12px;
+  padding: 16px;
+  border: 1px solid var(--cardBorder);
+}
+
+.status-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--textSecondary);
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.status-value {
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.text-success { color: var(--success); }
+.text-danger { color: var(--danger); }
+.text-warning { color: var(--warning); }
+.text-secondary { color: var(--textSecondary); }
+.text-white { color: #FFF; }
+.text-sm { font-size: 14px; }
+
+.trusted-badge {
+  text-align: center;
+  color: var(--accent);
+  font-size: 12px;
+  margin-bottom: 8px;
+}
+
+/* Modal */
+.auth-modal-overlay {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+}
+
+.auth-modal {
+  background: var(--surface);
+  border: 1px solid var(--cardBorder);
+  padding: 24px;
+  border-radius: 16px;
+  width: 80%;
+  text-align: center;
+}
+
+.pin-input {
+  background: #000;
+  color: #FFF;
+  border: 1px solid var(--cardBorder);
+  padding: 12px;
+  font-size: 24px;
+  letter-spacing: 8px;
+  width: 120px;
+  text-align: center;
+  margin: 20px 0;
+  border-radius: 8px;
+}
+
+.auth-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.btn-cancel, .btn-confirm {
+  flex: 1;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.btn-cancel {
+  background: transparent;
+  color: var(--textSecondary);
+  border: 1px solid var(--cardBorder);
+}
+
+.btn-confirm {
+  background: var(--accent);
+  color: #000;
+}
+
+.error-text {
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+/* Stuck command warning */
+.stuck-warning {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(251, 191, 36, 0.1);
+  border: 1px solid rgba(251, 191, 36, 0.3);
+  border-radius: 10px;
+  padding: 10px 14px;
+  margin-bottom: 12px;
+  font-size: 13px;
+  color: var(--warning);
+}
+
+.reset-btn {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  background: rgba(251, 191, 36, 0.2);
+  color: var(--warning);
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+/* Open glow effect */
+.garage-card.open-glow {
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.05);
+}
+
+.loader {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  color: var(--textSecondary);
+  font-size: 16px;
+}

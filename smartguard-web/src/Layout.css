@@ -1,0 +1,42 @@
+.main-content {
+  padding-bottom: 70px; /* Space for the bottom nav */
+}
+
+.bottom-nav {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 64px;
+  background-color: var(--navBg);
+  border-top: 1px solid var(--navBorder);
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  z-index: 50;
+}
+
+.nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #444444; /* Default inactive */
+  gap: 4px;
+  transition: color 0.2s;
+  width: 60px;
+}
+
+.nav-item span {
+  font-size: 10px;
+  font-weight: 500;
+}
+
+.nav-item.active {
+  color: #FFFFFF; /* Active white */
+}
+
+/* Hover effects for desktop users (if applicable) */
+.nav-item:hover {
+  opacity: 0.8;
+}

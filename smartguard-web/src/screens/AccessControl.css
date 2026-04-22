@@ -1,0 +1,119 @@
+.access-container {
+  padding: 20px;
+  position: relative;
+  min-height: calc(100vh - 70px);
+}
+
+.search-bar {
+  background: var(--surface);
+  border: 1px solid var(--cardBorder);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  padding: 12px;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.search-bar input {
+  background: transparent;
+  border: none;
+  color: #FFF;
+  flex: 1;
+  font-size: 14px;
+  outline: none;
+}
+
+.users-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.user-card {
+  display: flex;
+  align-items: center;
+  background: var(--surface);
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid var(--cardBorder);
+}
+
+.avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 16px;
+  margin-right: 16px;
+}
+
+.avatar.owner {
+  background: #FFF;
+  color: #000;
+}
+
+.avatar.member {
+  background: #1A1A1A;
+  color: #666;
+}
+
+.user-info {
+  flex: 1;
+}
+
+.user-name {
+  color: #FFF;
+  font-weight: bold;
+}
+
+.role-badge {
+  font-size: 10px;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+.owner-badge {
+  color: var(--warning);
+  background: rgba(251, 191, 36, 0.15);
+}
+
+.member-badge {
+  color: var(--accent);
+  background: rgba(0, 212, 255, 0.15);
+}
+
+.user-rfid {
+  color: var(--textMuted);
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+.more-btn {
+  background: transparent;
+  color: #666;
+}
+
+.fab {
+  position: fixed;
+  bottom: 90px;
+  right: calc(50vw - 220px); /* Aligns to the mobile container constraint */
+  width: 56px;
+  height: 56px;
+  border-radius: 14px;
+  background: #FFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+}
+
+@media (max-width: 480px) {
+  .fab {
+    right: 20px;
+  }
+}

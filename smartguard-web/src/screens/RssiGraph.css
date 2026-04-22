@@ -1,0 +1,89 @@
+.rssi-container {
+  padding: 20px;
+}
+
+.rssi-chip {
+  padding: 8px 16px;
+  border-radius: 20px;
+  background: var(--surface);
+  border: 1px solid var(--cardBorder);
+  color: var(--textFaint);
+  font-weight: 500;
+}
+
+.rssi-chip.active {
+  background: var(--cyanTint);
+  border: 1px solid rgba(0, 212, 255, 0.4);
+  color: var(--accent);
+}
+
+.current-values-row {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.val-card {
+  flex: 1;
+  background: var(--surface);
+  border: 1px solid var(--cardBorder);
+  border-radius: 12px;
+  padding: 12px;
+}
+
+.val-card.n1 { border-left: 2px solid var(--accent); }
+.val-card.n2 { border-left: 2px solid var(--node2Color); }
+.val-card.n3 { border-left: 2px solid var(--node3Color); }
+
+.val-label {
+  font-size: 12px;
+  color: var(--textDim);
+  margin-bottom: 4px;
+  font-weight: 600;
+}
+
+.val-digit {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.chart-box {
+  background: var(--surface);
+  border: 1px solid var(--cardBorder);
+  border-radius: 16px;
+  padding: 12px 0;
+  margin-bottom: 24px;
+}
+
+.section-title {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.variance-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.variance-card {
+  background: var(--surface);
+  border: 1px solid var(--cardBorder);
+  border-radius: 12px;
+  padding: 12px;
+  text-align: center;
+  position: relative;
+}
+
+.variance-card.active-alert {
+  background: rgba(248, 113, 113, 0.08);
+  border-color: rgba(248, 113, 113, 0.3);
+}
+
+.variance-badge {
+  color: var(--danger);
+  font-size: 10px;
+  font-weight: bold;
+  margin-top: 4px;
+}
