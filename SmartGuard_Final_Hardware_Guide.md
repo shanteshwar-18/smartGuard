@@ -1,4 +1,4 @@
-# SmartGuard IoT System – Final Hardware & Assembly Guide
+ SmartGuard IoT System – Final Hardware & Assembly Guide
 
 ## Phase 1: What Work Has Been Completed
 Congratulations! The software component of your 4th Semester IoT Project is **100% functional and production-ready**. 
